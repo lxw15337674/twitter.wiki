@@ -1,4 +1,4 @@
-import axios from 'axios';
+`import axios from 'axios';
 import Vue from 'vue';
 
 const Axios = axios.create({
@@ -59,3 +59,4 @@ export async function post(url, data) {
     });
   }
 }
+`
